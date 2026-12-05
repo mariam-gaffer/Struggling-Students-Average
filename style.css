@@ -1,0 +1,64 @@
+
+body {
+  background-color: #f0f0f0;
+  font-family: Arial;
+  text-align: center;
+  direction: rtl;
+}
+
+.card {
+  background-color: white;
+  width: 90%;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  color: #333;
+  font-size: 22px;
+}
+
+p {
+  color: #666;
+  font-size: 14px;
+}
+
+input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+th {
+  background-color: #eee;
+}
+
+#resultBox {
+  margin-top: 20px;
+  text-align: right;
+  color: #333;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>محلل درجات الطلاب المتعثرين</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>محلل درجات الطلاب المتعثرين</h1>
+
+<div class="form">
+  <label>رقم الطالب ID :</label>
+  <input type="number" id="studentId" placeholder="اكتب رقم الطالب">
+  <br><br>
+  <label>متوسط الدرجات :</label>
+  <input type="number" id="studentAvg" placeholder="اكتب المتوسط">
+  <br><br>
+  <button id="addBtn">اضافة</button>
+</div>
+
+<h3>قائمة الطلاب</h3>
+<table>
+  <tr>
+    <th>رقم الطالب</th>
+    <th>المتوسط</th>
+  </tr>
+  <tbody id="tableBody"></tbody>
+</table>
+
+<h3>الطلاب المتعثرين من 40 الي 49</h3>
+<div id="resultBox"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
